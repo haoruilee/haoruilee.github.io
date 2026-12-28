@@ -11,6 +11,12 @@ export type ShowcaseItem = {
 
 export const showcaseItems: ShowcaseItem[] = [
   {
+    title: 'DeepInfer-Mac',
+    kind: 'project',
+    href: 'https://github.com/haoruilee/DeepInfer-Mac',
+    description: 'An MLX inference project for DeepSeek-V4.1-Flash on Apple Silicon, exploring SSD expert streaming, DSpark, and bounded SWA replay.',
+  },
+  {
     title: 'ReleaseLog',
     kind: 'project',
     href: 'https://releaselog.site/',
